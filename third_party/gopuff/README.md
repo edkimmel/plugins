@@ -14,6 +14,8 @@ substitutions.
   staples, frozen food
 - **Snacks and drinks:** chips, candy, ice cream, soda, water, coffee, energy
   drinks
+- **Beer, wine and spirits:** where Gopuff sells them, for customers of legal
+  drinking age with ID
 - **Household:** cleaning supplies, laundry detergent, paper towels, toilet
   paper, trash bags
 - **Health and personal care:** cold and allergy medicine, pain relief,

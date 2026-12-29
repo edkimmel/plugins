@@ -7,7 +7,7 @@
     "grokbot": "0.49.0",
     "sand": "0.49.0"
   },
-  "description": "Grocery delivery from Gopuff in as fast as 15 minutes: fresh food, snacks, drinks and household essentials, with many locations open late or 24/7. Shop for the whole week or just tonight: produce, meat and seafood, milk and eggs, frozen food, ice cream, cleaning supplies, paper towels, personal care, cold medicine, diapers, pet food, batteries and phone chargers. Ask Grok to restock your usual, plan dinner, stock a party or find what's on sale. It shops your nearest Gopuff at app prices with no markups or substitutions, builds your cart, shows you the total, places the order when you say yes and tracks it to your door.",
+  "description": "Grocery delivery from Gopuff in as fast as 15 minutes: fresh food, snacks, drinks and household essentials, with many locations open late or 24/7. Shop for the whole week or just tonight: produce, meat and seafood, milk and eggs, frozen food, ice cream, beer, wine and spirits, cleaning supplies, paper towels, personal care, cold medicine, diapers, pet food, batteries and phone chargers. Ask Grok to restock your usual, plan dinner, stock a party or find what's on sale. It shops your nearest Gopuff at app prices with no markups or substitutions, builds your cart, shows you the total, places the order when you say yes and tracks it to your door.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
